@@ -1,10 +1,6 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-
-# Virtual environments
+vídeo.avi
 .venv
+__pycache__
+.python-version
+*.pyc
+.DS_Store
